@@ -50,3 +50,4 @@ enabled = false
 port = 25565
 map = "Velocity"
 show-plugins = false
+# Updated for Render deploy
